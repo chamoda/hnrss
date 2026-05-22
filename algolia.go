@@ -20,7 +20,7 @@ const (
 type userAgentTransport struct{ rt http.RoundTripper }
 
 func (t userAgentTransport) RoundTrip(r *http.Request) (*http.Response, error) {
-	r.Header.Set("User-Agent", "hnrss/2.1.1 (+https://hnrss.org/)")
+	r.Header.Set("User-Agent", "")
 	return t.rt.RoundTrip(r)
 }
 
